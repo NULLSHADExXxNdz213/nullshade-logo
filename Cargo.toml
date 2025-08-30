@@ -1,0 +1,11 @@
+[package]
+name = "nullshade_logo"
+version = "0.1.0"
+edition = "2021"
+authors = ["NULLSHADExXxNdz213 <nullshade@protonmail.com>"]
+description = "Custom logo system for CREDENTIAL EXTRACTOR PRO"
+license = "MIT"
+repository = "https://github.com/NULLSHADExXxNdz213/nullshade-logo"
+
+[dependencies]
+colored = "3.0.0"
